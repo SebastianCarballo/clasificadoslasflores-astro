@@ -66,7 +66,7 @@ try {
   check('home 200', home.status === 200, String(home.status));
   check('home tiene 1 h1', (home.text.match(/<h1/g) ?? []).length === 1);
   check('home canonical', home.text.includes('rel="canonical"'));
-  check('home OG propia', home.text.includes('/og-cover.svg'));
+  check('home OG propia', home.text.includes('/og-cover.png'));
   check('home prueba social real', home.text.includes('publicado') && home.text.includes('verificados') && !home.text.includes('reseñas'));
   check('home motion system', home.text.includes('data-reveal-group') && home.text.includes('float-soft'));
   check('home iconos SVG marca', home.text.includes('icon-whatsapp') || home.text.includes('icon-search'));
@@ -132,7 +132,7 @@ try {
   check('sitemap 200 + fichas + lastmod', sm.status === 200 && sm.text.includes('/comercio/') && sm.text.includes('<lastmod>'));
   const robots = await get('/robots.txt');
   check('robots 200', robots.status === 200);
-  const og = await get('/og-cover.svg');
+  const og = await get('/og-cover.png');
   check('og-cover 200', og.status === 200);
 
   const notFound = await get('/comercio/no-existe-xyz/');

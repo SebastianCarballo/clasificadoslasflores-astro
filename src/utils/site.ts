@@ -36,7 +36,7 @@ export const SITE = {
   tagline: 'El directorio local de Las Flores, Buenos Aires',
   url: 'https://clasificadoslasflores.com.ar',
   locale: 'es_AR',
-  defaultImage: '/og-cover.svg',
+  defaultImage: '/og-cover.png',
 };
 
 // Socio estratégico: agencia de marketing digital que trabaja a la par.
