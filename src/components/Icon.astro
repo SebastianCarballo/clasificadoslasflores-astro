@@ -14,8 +14,7 @@ interface Props {
     | 'clock'
     | 'globe'
     | 'mail'
-  | 'arrow-right'
-  | 'arrow-left'
+    | 'arrow-right'
   | 'megafono'
   | 'send';
   size?: number;
@@ -35,7 +34,6 @@ const BRANDS: Record<string, string> = {
 };
 
 import {
-  ArrowLeft,
   ArrowRight,
   Check,
   Clock,
@@ -60,7 +58,6 @@ const UI_ICONS = {
   globe: Globe,
   mail: Mail,
   'arrow-right': ArrowRight,
-  'arrow-left': ArrowLeft,
   megafono: Megaphone,
 };
 const UiIcon = UI_ICONS[name as keyof typeof UI_ICONS];

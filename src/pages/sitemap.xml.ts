@@ -1,6 +1,7 @@
 import { listBusinesses } from '@/data/businesses';
 import { listCategories } from '@/data/categories';
 
+
 const base = 'https://clasificadoslasflores.com.ar';
 
 export async function GET() {

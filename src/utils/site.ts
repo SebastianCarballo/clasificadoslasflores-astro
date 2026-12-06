@@ -5,14 +5,6 @@ export function whatsappLink(phone: string, businessName: string): string {
   return `https://wa.me/${phone}?text=${text}`;
 }
 
-export function formatPrice(value: number): string {
-  return new Intl.NumberFormat('es-AR', {
-    style: 'currency',
-    currency: 'ARS',
-    maximumFractionDigits: 0,
-  }).format(value);
-}
-
 // Muestra legible de un teléfono AR internacional sin + ("5492224421234" → "+54 9 2224 42-1234").
 // El href tel: sigue usando el número crudo.
 export function formatPhoneDisplay(phone: string): string {
@@ -47,13 +39,6 @@ export const STUDIO = {
   url: 'https://membystudio.com',
   rol: 'Socio estratégico: diseño, posicionamiento y difusión del portal.',
 };
-
-export function normalizeText(value: string): string {
-  return value
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '');
-}
 
 import type { ImageMetadata } from 'astro';
 

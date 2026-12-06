@@ -1,8 +1,7 @@
 import { listBusinesses } from '@/data/businesses';
 import { listCategories } from '@/data/categories';
 
-// Índice compacto para el asistente virtual. Se genera en build desde las
-// collections y se sirve como JSON estático; el widget lo pide solo al abrirse.
+// Se genera en el build; el widget solo lo descarga al abrirse.
 export async function GET() {
   const [businesses, categories] = await Promise.all([listBusinesses(), listCategories()]);
   const catName = new Map(categories.map((c) => [c.slug, c.name]));
@@ -28,7 +27,6 @@ export async function GET() {
   return new Response(body, {
     headers: {
       'Content-Type': 'application/json',
-      'Cache-Control': 'public, max-age=3600',
     },
   });
 }

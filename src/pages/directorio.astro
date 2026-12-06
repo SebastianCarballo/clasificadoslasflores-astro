@@ -10,8 +10,8 @@ import { listCategories } from '@/data/categories';
 const businesses = await listBusinesses();
 const categories = await listCategories();
 
-// Nota de arquitectura: con `output: 'static'` esta página se prerenderiza UNA vez
-// (sin query params). El filtrado por ?q=/?cat= ocurre 100% en el cliente
+// Nota de arquitectura: esta ruta se prerenderiza UNA vez (sin query params).
+// El filtrado por ?q=/?cat= ocurre 100% en el cliente
 // (mejora progresiva: sin JS se ven todos los resultados).
 ---
 
